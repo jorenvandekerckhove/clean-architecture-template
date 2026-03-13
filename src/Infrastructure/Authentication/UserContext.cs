@@ -5,13 +5,6 @@ namespace Infrastructure.Authentication;
 
 internal sealed class UserContext : IUserContext
 {
-    private sealed class UserContextUnavailableException : Exception
-    {
-        public UserContextUnavailableException() : base("User context is unavailable")
-        {
-        }
-    }
-
     private readonly IHttpContextAccessor _httpContextAccessor;
 
     public UserContext(IHttpContextAccessor httpContextAccessor)
