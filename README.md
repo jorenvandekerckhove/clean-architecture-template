@@ -13,7 +13,7 @@ What's included in the template?
   - Permission authorization
   - EF Core, PostgreSQL
   - Serilog
-- Seq for searching and analyzing structured logs
-  - Seq is available at http://localhost:8081 by default
 - Testing projects
   - Architecture testing
+
+This is made with the clean architecture template coming from Milan Jovanović.
